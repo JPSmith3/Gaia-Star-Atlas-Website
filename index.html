@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gaia – Star Atlas | Never miss a night like this</title>
+  <meta name="description" content="Gaia 2.0 tells you what's worth seeing tonight from exactly where you are: conditions, planets, space station passes, meteor showers and photo targets, with a sky map you can explore.">
+  <meta name="theme-color" content="#05050d">
+  <meta name="apple-itunes-app" content="app-id=6757340614">
+  <meta property="og:title" content="Gaia 2.0 – Never miss a night like this">
+  <meta property="og:description" content="Conditions, planets, events and photo tips for exactly where you are. Redesigned from the ground up.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gaiastaratlas.com/">
+  <meta property="og:image" content="https://gaiastaratlas.com/assets/img/hero-perseid-1400.jpg">
+  <link rel="canonical" href="https://gaiastaratlas.com/">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/app-icon.png">
+  <link rel="preload" as="image" href="/assets/img/hero-perseid-2400.jpg" imagesrcset="/assets/img/hero-perseid-1400.jpg 1400w, /assets/img/hero-perseid-2400.jpg 2400w, /assets/img/hero-perseid-3200.jpg 3200w" imagesizes="100vw">
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+</head>
+<body>
+
+<!-- Icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.38-3.68zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.68-1.28z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 18c4-9 12-13 18-12"/><circle cx="15" cy="8.2" r="2.2" fill="currentColor" stroke="none"/><path d="M3 21h18" opacity=".5"/></symbol>
+    <symbol id="i-aurora" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 17c2-6 4-9 6-9s2 5 4 5 3-6 6-8"/><path d="M3 21h18" opacity=".5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="currentColor"><path d="M10 3l1.6 4.9L16.5 9.5l-4.9 1.6L10 16l-1.6-4.9L3.5 9.5l4.9-1.6zM18 13l.9 2.6 2.6.9-2.6.9L18 20l-.9-2.6-2.6-.9 2.6-.9z"/></symbol>
+    <symbol id="i-widget" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="17" height="7" rx="2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 00.6-7.95A6 6 0 006.3 9.5 4.3 4.3 0 007 18z"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></symbol>
+    <symbol id="i-toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="16.5" cy="12" r="3" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Gaia home">
+      <img src="/assets/img/app-icon.png" alt="" width="30" height="30">
+      <span>GAIA</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#tonight">Tonight</a>
+      <a href="#sky-map">Sky Map</a>
+      <a href="#ask-gaia">Ask Gaia</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/support">Support</a>
+      <a class="btn small" href="https://apps.apple.com/us/app/gaia-star-atlas/id6757340614">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <img class="hero-photo" src="/assets/img/hero-perseid-2400.jpg"
+         srcset="/assets/img/hero-perseid-1400.jpg 1400w, /assets/img/hero-perseid-2400.jpg 2400w, /assets/img/hero-perseid-3200.jpg 3200w"
+         sizes="100vw" alt="A Perseid meteor streaks past the Milky Way above a line of spruce trees at night" fetchpriority="high">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow reveal"><span class="pill">New</span> Gaia 2.0</span>
+        <h1 class="reveal d1">Never miss a night like this.</h1>
+        <p class="lead reveal d2">Gaia tells you when the sky is worth going out for, and what you'll see when you do: clear nights, planets, meteor showers and passing space stations, worked out for exactly where you are.</p>
+        <div class="cta-row reveal d3">
+          <a class="btn" href="https://apps.apple.com/us/app/gaia-star-atlas/id6757340614"><svg><use href="#i-apple"/></svg>Download on the App Store</a>
+          <a class="btn ghost" href="#whats-new">What's new in 2.0</a>
+        </div>
+        <p class="fine reveal d3">Free on iPhone and iPad. No account needed.</p>
+      </div>
+      <div class="phone reveal d2">
+        <img src="/assets/img/02-tonight.jpg" srcset="/assets/img/02-tonight.jpg 660w, /assets/img/02-tonight@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Gaia's Tonight screen: San Francisco, a sky score of 57, fair, partly cloudy, dark from 6:28 PM, with a Tiangong pass and planets up tonight" width="660" height="1434">
+      </div>
+    </div>
+    <p class="photo-credit">Perseid meteor over Spruce Knob, West Virginia. Photo: NASA/Bill Ingalls</p>
+  </section>
+
+  <!-- What's new strip -->
+  <section id="whats-new" class="new-strip" aria-label="Gaia 2.0 at a glance">
+    <div class="wrap">
+      <div class="item reveal"><div class="num">2.0</div><p>A new look on every screen, from the welcome to the widgets.</p></div>
+      <div class="item reveal d1"><div class="num">88</div><p>Constellations, drawn as figures right on the Sky Map.</p></div>
+      <div class="item reveal d2"><div class="num">10<small> min</small></div><p>Heads-up before a bright space station pass.</p></div>
+      <div class="item reveal d3"><div class="num">0</div><p>Accounts. Your plans and log stay in your own iCloud.</p></div>
+    </div>
+  </section>
+
+  <!-- Tonight -->
+  <section id="tonight" class="block">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow reveal">Tonight</span>
+        <h2 class="reveal">One look tells you if it's worth going out.</h2>
+        <p class="muted reveal">Tonight opens with a score for the night ahead, built from clouds, darkness, the Moon and light pollution where you are. Below it: what's up, when it rises, and the best moment to look.</p>
+        <ul class="ticks reveal">
+          <li><svg><use href="#i-check"/></svg><span><strong>Up tonight.</strong> Planets with real rise times and the hour they're highest.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Conditions.</strong> The hour-by-hour forecast from Apple Weather, scored for stargazing.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Tonight's path.</strong> Tap anything to see where it goes and when it clears the horizon.</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone reveal"><img src="/assets/img/03-up-tonight.jpg" srcset="/assets/img/03-up-tonight.jpg 660w, /assets/img/03-up-tonight@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Up tonight: Venus, Jupiter and Mars with rise times, Shoot tonight and Coming up" loading="lazy" width="660" height="1434"></div>
+        <div class="phone reveal d2"><img src="/assets/img/04-planet-detail.jpg" srcset="/assets/img/04-planet-detail.jpg 660w, /assets/img/04-planet-detail@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Jupiter's page: tonight's path chart, rises 9:19 PM, highest 4:03 AM at 66 degrees" loading="lazy" width="660" height="1434"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sky Map -->
+  <section id="sky-map" class="block skymap">
+    <div class="wrap split flip">
+      <div>
+        <span class="eyebrow reveal">Sky Map</span>
+        <h2 class="reveal">The sky, drawn the way you imagined it.</h2>
+        <p class="muted reveal">Hold up your phone and Orion is there, bow drawn, belt lined up with the real stars. Stars glow in their true colors, the Milky Way runs across the sky, and nebulae and galaxies open with real photos.</p>
+        <ul class="ticks reveal">
+          <li><svg><use href="#i-check"/></svg><span><strong>Search the sky</strong> for any star, planet or nebula and fly straight to it.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Move through time</strong> to see the sky later tonight or on any date.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Red night mode</strong> keeps your eyes adjusted to the dark. Try it on this page.</span></li>
+        </ul>
+        <button id="night-toggle" class="night-toggle reveal" type="button" aria-pressed="false">
+          Night mode <span class="switch" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="shots">
+        <div id="map-swap" class="phone swap reveal">
+          <img src="/assets/img/08-sky-map.jpg" srcset="/assets/img/08-sky-map.jpg 660w, /assets/img/08-sky-map@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Sky Map showing Orion drawn as a figure over its stars, with the Orion Nebula, Rigel, Betelgeuse and Sirius labelled" loading="lazy" width="660" height="1434">
+          <img src="/assets/img/12-night-mode.jpg" srcset="/assets/img/12-night-mode.jpg 660w, /assets/img/12-night-mode@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="" loading="lazy" width="660" height="1434">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Space stations and alerts -->
+  <section id="alerts" class="block">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow reveal">Space stations and alerts</span>
+        <h2 class="reveal">Look up at the right moment.</h2>
+        <p class="muted reveal">Gaia watches the sky so you don't have to, and only speaks up when it's worth going outside.</p>
+        <ul class="ticks reveal">
+          <li><svg><use href="#i-check"/></svg><span><strong>The ISS and Tiangong.</strong> Where each pass appears, how high it climbs and where it fades into Earth's shadow, with an alert about ten minutes before a bright one.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Aurora alerts.</strong> When NOAA's forecast says the northern lights could reach you, you'll hear about it.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>Clear nights and big events.</strong> A note when tonight is clear, and before meteor showers and eclipses.</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone reveal"><img src="/assets/img/16-space-station.jpg" srcset="/assets/img/16-space-station.jpg 660w, /assets/img/16-space-station@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Tiangong pass tonight at 5:38 PM for 5 minutes, west to northeast, drawn on a sky dome" loading="lazy" width="660" height="1434"></div>
+        <div class="phone reveal d2"><img src="/assets/img/01-alerts.jpg" srcset="/assets/img/01-alerts.jpg 660w, /assets/img/01-alerts@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Gaia's alerts: clear skies tonight, Ursids peak coming up, and a plan starting in an hour" loading="lazy" width="660" height="1434"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature grid -->
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <span class="eyebrow reveal">Plan the good nights</span>
+        <h2 class="reveal">Never find out the next morning.</h2>
+        <p class="muted reveal">Gaia keeps track of what's coming and tells you when it matters, then helps you pick the hour to go out.</p>
+      </div>
+      <div class="grid">
+        <article class="card reveal">
+          <div class="icon"><svg><use href="#i-cal"/></svg></div>
+          <h3>Calendar</h3>
+          <p>Meteor showers, eclipses, the Moon, planets and passes, each explained in plain words with when to look.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="icon"><svg><use href="#i-moon"/></svg></div>
+          <h3>Plan a viewing</h3>
+          <p>Gaia suggests the best time from the Moon, darkness and the forecast, then reminds you and checks the weather the day before.</p>
+        </article>
+        <article class="card reveal d2">
+          <div class="icon"><svg><use href="#i-eye"/></svg></div>
+          <span class="tag">New</span>
+          <h3>Observing log</h3>
+          <p>Mark what you've seen, add notes and photos, and watch your list grow.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon"><svg><use href="#i-widget"/></svg></div>
+          <span class="tag">New</span>
+          <h3>Widgets and Live Activities</h3>
+          <p>Tonight, What's up, Moon, Coming up and Space station on your Home and Lock Screen.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="icon"><svg><use href="#i-wave"/></svg></div>
+          <span class="tag">New</span>
+          <h3>Siri and Shortcuts</h3>
+          <p>"How's tonight?" Ask for the next meteor shower or space station pass, or turn on night mode hands-free.</p>
+        </article>
+        <article class="card reveal d2">
+          <div class="icon"><svg><use href="#i-cloud"/></svg></div>
+          <span class="tag">New</span>
+          <h3>iCloud sync</h3>
+          <p>Your plans, gear, log and settings follow you between iPhone and iPad, in your own private iCloud.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shoot tonight -->
+  <section class="block">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow reveal">Shoot tonight <span class="pill" style="background:rgba(255,159,67,.14);color:var(--amber)">Gaia Pro</span></span>
+        <h2 class="reveal">Know what your camera can catch.</h2>
+        <p class="muted reveal">Tell Gaia what you shoot with, from a phone to a tracked telescope. It ranks tonight's targets by how well they fit your lenses, sensor and mount, and gives you settings to start from.</p>
+        <ul class="ticks reveal">
+          <li><svg><use href="#i-check"/></svg><span><strong>A match score</strong> for every target, by focal length, aperture, sensor and tracking.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>When it's up</strong> and when it's highest, from where you are.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><strong>One tap to plan</strong> the shoot and get a reminder.</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone reveal"><img src="/assets/img/17-shoot-tonight.jpg" srcset="/assets/img/17-shoot-tonight.jpg 660w, /assets/img/17-shoot-tonight@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="Tonight with your gear: Cygnus Region 90 percent match, Orion Constellation 90 percent, Veil Nebula 82 percent" loading="lazy" width="660" height="1434"></div>
+        <div class="phone reveal d2"><img src="/assets/img/10-deep-sky.jpg" srcset="/assets/img/10-deep-sky.jpg 660w, /assets/img/10-deep-sky@2x.jpg 1320w" sizes="(max-width: 640px) 46vw, 280px" alt="The Orion Nebula's card in the Sky Map with a photo and Track, Plan and Pin buttons" loading="lazy" width="660" height="1434"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ask Gaia -->
+  <section id="ask-gaia" class="block ask">
+    <div class="wrap split flip">
+      <div>
+        <span class="eyebrow reveal"><svg width="16" height="16" style="color:var(--text)"><use href="#i-spark"/></svg> Ask Gaia <span class="pill" style="background:rgba(255,159,67,.14);color:var(--amber)">Gaia Pro</span></span>
+        <h2 class="reveal">Ask anything. Get an answer for tonight.</h2>
+        <p class="muted reveal">Ask Gaia knows tonight's sky where you are, the weather, and the gear you've added. Gaia Pro can answer with Claude, an AI from Anthropic, for answers that follow the whole conversation. Apple Intelligence on your iPhone stays as the private, on-device option.</p>
+        <div class="privacy-box reveal">
+          <div><svg><use href="#i-send"/></svg><span><strong>What's sent</strong>Your question, the conversation, and tonight's details for your city.</span></div>
+          <div><svg><use href="#i-lock"/></svg><span><strong>What isn't</strong>Your exact location, your name, or anything else on your phone.</span></div>
+          <div><svg><use href="#i-toggle"/></svg><span><strong>Your choice</strong>Claude is off until you turn it on, and you can switch back any time.</span></div>
+        </div>
+      </div>
+      <div class="chat" aria-label="Example conversation">
+        <span class="eyebrow reveal" style="font-size:11px;color:var(--faint)">Example conversation</span>
+        <div class="bubble me reveal">Can I photograph Jupiter tonight with my 70–300mm?</div>
+        <div class="bubble gaia reveal d1"><span class="by">Gaia · answered by Claude</span>Yes. Jupiter rises at 9:19 PM and is highest at 4:03 AM, 66° up, so the best shots come after midnight. At 300mm it will be small but you'll catch its four bright moons. Try ISO 400, f/5.6 and 1/60 s, and shoot a short burst.</div>
+        <div class="bubble me reveal d2">Will the clouds clear?</div>
+        <div class="bubble gaia reveal d3"><span class="by">Gaia · answered by Claude</span>Partly. The forecast clears from about 11 PM, so plan for the early morning when Jupiter is high anyway.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learn + AR -->
+  <section class="block" style="padding-top:40px">
+    <div class="wrap grid">
+      <article class="card reveal">
+        <div class="icon"><svg><use href="#i-camera"/></svg></div>
+        <h3>Camera view</h3>
+        <p>Point your phone at the sky to name what you see. Trace your roofline once and Gaia tells you when things clear it. Gaia Pro adds every constellation and deep-sky object.</p>
+      </article>
+      <article class="card reveal d1">
+        <div class="icon"><svg><use href="#i-scope"/></svg></div>
+        <h3>Deep sky</h3>
+        <p>Galaxies, nebulae and star clusters with real photos, from the Orion Nebula to the Whirlpool Galaxy.</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="icon"><svg><use href="#i-book"/></svg></div>
+        <h3>Learn</h3>
+        <p>Beginner guides, a glossary and star types explained, for when you want to know what you're looking at.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="block">
+    <div class="wrap">
+      <div class="block-head center">
+        <span class="eyebrow reveal">Pricing</span>
+        <h2 class="reveal">Free to start. Pro when you're ready.</h2>
+        <p class="muted reveal">Everything you need to go out tonight is free. Gaia Pro adds the tools for going further.</p>
+      </div>
+      <div class="plans">
+        <div class="plan reveal">
+          <h3>Gaia</h3>
+          <div class="price">Free</div>
+          <p class="muted">For every clear night.</p>
+          <ul class="ticks">
+            <li><svg><use href="#i-check"/></svg><span>Tonight's score, conditions and what's up</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Sky Map and camera view with the best-known constellations</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Calendar, plans and reminders</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Space station and aurora alerts</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Widgets, Siri, observing log and iCloud sync</span></li>
+          </ul>
+          <a class="btn ghost" href="https://apps.apple.com/us/app/gaia-star-atlas/id6757340614">Download free</a>
+        </div>
+        <div class="plan pro reveal d1">
+          <h3>Gaia Pro</h3>
+          <div class="price">$4.99<small> / month</small></div>
+          <p class="muted">or $29.99 a year</p>
+          <ul class="ticks">
+            <li><svg><use href="#i-check"/></svg><span>Everything in Gaia</span></li>
+            <li><svg><use href="#i-check"/></svg><span>All 88 constellations</span></li>
+            <li><svg><use href="#i-check"/></svg><span>The full sky in camera view</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Shoot tonight: targets and settings for your gear</span></li>
+            <li><svg><use href="#i-check"/></svg><span>Ask Gaia, with answers from Claude if you choose</span></li>
+          </ul>
+          <a class="btn" href="https://apps.apple.com/us/app/gaia-star-atlas/id6757340614">Get Gaia Pro</a>
+        </div>
+      </div>
+      <p class="fine" style="text-align:center;margin-top:28px">Prices in US dollars. Subscriptions renew automatically through your Apple Account until cancelled. <a href="/terms">Terms</a></p>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final">
+    <canvas id="sky-2" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <img class="icon reveal" src="/assets/img/app-icon.png" alt="Gaia app icon" width="96" height="96" loading="lazy">
+      <h2 class="reveal">The next clear night is coming.</h2>
+      <p class="muted reveal" style="max-width:40ch;margin:0 auto 34px">Get Gaia now, and it'll tell you when.</p>
+      <div class="cta-row reveal" style="justify-content:center">
+        <a class="btn" href="https://apps.apple.com/us/app/gaia-star-atlas/id6757340614"><svg><use href="#i-apple"/></svg>Download on the App Store</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <a href="https://orbitallabs.co">Orbital Labs</a>. Weather from Apple Weather.</span>
+    <nav aria-label="Footer">
+      <a href="/support">Support</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="mailto:support@gaiastaratlas.com">support@gaiastaratlas.com</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
